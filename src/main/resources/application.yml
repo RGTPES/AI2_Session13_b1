@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: session13-b1-mcp-client
+  main:
+    banner-mode: "off"
+    web-application-type: none
+  ai:
+    mcp:
+      client:
+        # Manual beans are declared in McpClientConfig.
+        enabled: false
+
+rikkei:
+  mcp:
+    postgres-url: ${POSTGRES_MCP_URL:postgresql://postgres:postgres@localhost:5432/rikkei_logistics_db}
+    # Forward slashes avoid Java/YAML backslash escaping problems on Windows.
+    filesystem-root: ${FILESYSTEM_MCP_ROOT:C:/data/logistics/}
+    initialization-timeout: 45s
+    request-timeout: 20s
+    exit-after-verification: ${MCP_EXIT_AFTER_VERIFICATION:false}
+
+logging:
+  level:
+    root: INFO
+    org.springframework: INFO
+    org.hibernate: WARN

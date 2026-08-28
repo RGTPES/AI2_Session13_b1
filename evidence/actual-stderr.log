@@ -1,0 +1,31 @@
+2026-08-27 21:45:51.693 INFO  [main] c.r.s.Session13B1Application - Starting Session13B1Application v0.0.1-SNAPSHOT using Java 23.0.2 with PID 26524 (D:\AI2\Session13_b1\build\libs\Session13_b1-0.0.1-SNAPSHOT.jar started by RGT in D:\AI2\Session13_b1)
+2026-08-27 21:45:51.701 INFO  [main] c.r.s.Session13B1Application - No active profile set, falling back to 1 default profile: "default"
+2026-08-27 21:45:54.796 INFO  [main] c.r.s.config.McpClientConfig - Initializing Postgres MCP server (handshake timeout: PT45S)
+2026-08-27 21:45:54.865 INFO  [boundedElastic-1] i.m.c.transport.StdioClientTransport - MCP server starting.
+2026-08-27 21:45:54.916 INFO  [boundedElastic-1] i.m.c.transport.StdioClientTransport - MCP server started
+2026-08-27 21:45:58.367 INFO  [pool-2-thread-1] i.m.client.LifecycleInitializer - Server response with Protocol: 2024-11-05, Capabilities: ServerCapabilities[completions=null, experimental=null, logging=null, prompts=null, resources=ResourceCapabilities[subscribe=null, listChanged=null], tools=ToolCapabilities[listChanged=null]], Info: Implementation[name=example-servers/postgres, title=null, version=0.1.0, description=null, icons=null, websiteUrl=null] and Instructions null
+2026-08-27 21:45:58.391 INFO  [main] c.r.s.config.McpClientConfig - Connected successfully to Postgres MCP server
+2026-08-27 21:45:58.398 INFO  [main] c.r.s.config.McpClientConfig - Initializing FileSystem MCP server (handshake timeout: PT45S)
+2026-08-27 21:45:58.398 INFO  [boundedElastic-1] i.m.c.transport.StdioClientTransport - MCP server starting.
+2026-08-27 21:45:58.423 INFO  [boundedElastic-1] i.m.c.transport.StdioClientTransport - MCP server started
+2026-08-27 21:46:02.305 INFO  [pool-11-thread-1] i.m.c.transport.StdioClientTransport - STDERR Message received: Secure MCP Filesystem Server running on stdio
+2026-08-27 21:46:02.320 INFO  [pool-9-thread-1] i.m.client.LifecycleInitializer - Server response with Protocol: 2025-11-25, Capabilities: ServerCapabilities[completions=null, experimental=null, logging=null, prompts=null, resources=null, tools=ToolCapabilities[listChanged=true]], Info: Implementation[name=secure-filesystem-server, title=null, version=0.2.0, description=null, icons=null, websiteUrl=null] and Instructions null
+2026-08-27 21:46:02.321 INFO  [main] c.r.s.config.McpClientConfig - Connected successfully to FileSystem MCP server
+2026-08-27 21:46:02.327 INFO  [pool-11-thread-1] i.m.c.transport.StdioClientTransport - STDERR Message received: Client does not support MCP Roots, using allowed directories set from server args: [ 'C:\\data\\logistics' ]
+2026-08-27 21:46:02.398 WARN  [main] o.s.a.m.a.p.s.SyncMcpSamplingProvider - No sampling methods found
+2026-08-27 21:46:02.400 WARN  [main] o.s.a.m.a.p.e.SyncMcpElicitationProvider - No elicitation methods found
+2026-08-27 21:46:02.417 INFO  [main] c.r.s.Session13B1Application - Started Session13B1Application in 12.03 seconds (process running for 13.449)
+2026-08-27 21:46:02.462 INFO  [main] c.r.s.runner.McpConnectionVerifier - MCP verification OK - Postgres tools: 1, FileSystem tools: 14
+2026-08-27 21:46:02.463 INFO  [main] c.r.s.runner.McpConnectionVerifier - Verification-only mode complete; closing Spring context
+2026-08-27 21:46:02.600 WARN  [ForkJoinPool.commonPool-worker-1] i.m.c.transport.StdioClientTransport - MCP server process failed with code 1
+2026-08-27 21:46:02.617 INFO  [main] c.r.s.l.McpClientLifecycleManager - Closed Postgres MCP client gracefully
+2026-08-27 21:46:02.729 WARN  [ForkJoinPool.commonPool-worker-1] i.m.c.transport.StdioClientTransport - MCP server process failed with code 1
+2026-08-27 21:46:02.730 INFO  [main] c.r.s.l.McpClientLifecycleManager - Closed FileSystem MCP client gracefully
+2026-08-27 21:46:05.749 WARN  [main] c.r.s.l.McpClientLifecycleManager - Terminating orphaned MCP subprocess pid=25836 command=C:\Windows\System32\cmd.exe
+2026-08-27 21:46:05.751 WARN  [main] c.r.s.l.McpClientLifecycleManager - Terminating orphaned MCP subprocess pid=24568 command=C:\Program Files\nodejs\node.exe
+2026-08-27 21:46:05.752 WARN  [main] c.r.s.l.McpClientLifecycleManager - Terminating orphaned MCP subprocess pid=19100 command=C:\Program Files\nodejs\node.exe
+2026-08-27 21:46:05.754 WARN  [main] c.r.s.l.McpClientLifecycleManager - Terminating orphaned MCP subprocess pid=18376 command=C:\Program Files\nodejs\node.exe
+2026-08-27 21:46:05.756 WARN  [main] c.r.s.l.McpClientLifecycleManager - Terminating orphaned MCP subprocess pid=16372 command=C:\Program Files\nodejs\node.exe
+2026-08-27 21:46:05.760 WARN  [main] c.r.s.l.McpClientLifecycleManager - Terminating orphaned MCP subprocess pid=9692 command=C:\Windows\System32\conhost.exe
+2026-08-27 21:46:05.762 WARN  [main] c.r.s.l.McpClientLifecycleManager - Terminating orphaned MCP subprocess pid=6704 command=C:\Windows\System32\cmd.exe
+2026-08-27 21:46:05.764 WARN  [main] c.r.s.l.McpClientLifecycleManager - Terminating orphaned MCP subprocess pid=4276 command=C:\Windows\System32\conhost.exe
